@@ -4,6 +4,7 @@ Required dependencies before building KaleWithFriends:
 * Play! Framework version 2.3.7
 
 ### Instructions
+Install required dependencies on development computer.
 Clone, fork, or download KaleWithFriends repository.
 Open a terminal and navigate to the KaleWithFriends project directory.
 To Test the dependencies and KaleWithFriends, type:
