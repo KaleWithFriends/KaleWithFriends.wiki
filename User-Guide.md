@@ -14,9 +14,14 @@ The farmer's profile page contains information for a farmer's name, location, an
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/farmersProfile.jpg | height = 400px ]]
 
 #Cookbook
-Cookbook contains a list of all available recipes supported by KaleWithFriends. The search bar allows you search for specific recipes.
+Cookbook contains a list of all available recipes supported by KaleWithFriends. The search bar allows you search for specific recipes. Clicking on a recipe will bring you the recipe page.
 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/cookbook.jpg | height = 400px ]]
+
+#Recipe
+The recipe page contains information on a specific recipe. A picture, directions, and ingredients required are shown. Below the instructions, there are user reviews for the recipe.
+
+[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/recipe.png | height = 400px ]]
 
 #Local
 The local page provides a map and location of farmer's market nearby.
@@ -29,6 +34,7 @@ The meal planner page provides all recipes that you are able to make given the l
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/mealPlanner.jpg | height = 400px ]]
 
 #Available Now
-The Available Now page contains all the fresh produce you can currently buy. The table lists the farmer, produce, price, and how much stock is available for purchase.
+The Available Now page contains all the fresh produce you can currently buy. The table lists the farmer, produce, price, and how much stock is available for purchase. Clicking on a farmer will bring you their profile page.
+
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/availableNow.jpg | height = 400px ]]
 
