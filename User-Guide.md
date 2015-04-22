@@ -9,12 +9,12 @@ Once logged in, you will be presented the Dashboard page. Here you will be able 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/dashboard.jpg | height = 400px ]]
 
 #Farmer's Profile
-Contains information of a farmer's name, location, and their current stock of produce.
+The farmer's profile page contains information for a farmer's name, location, and their current inventory of produce.
 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/farmersProfile.jpg | height = 400px ]]
 
 #Cookbook
-Contains a list of all available recipes supported by KaleWithFriends. The search bar allows you search for specific recipes.
+Cookbook contains a list of all available recipes supported by KaleWithFriends. The search bar allows you search for specific recipes.
 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/cookbook.jpg | height = 400px ]]
 
@@ -29,6 +29,6 @@ The meal planner page provides all recipes that you are able to make given the l
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/mealPlanner.jpg | height = 400px ]]
 
 #Available Now
-The Available Now page contains all the fresh produce you can currently buy. The table lists the farmer, produce, price, and how much stock is left.
+The Available Now page contains all the fresh produce you can currently buy. The table lists the farmer, produce, price, and how much stock is available for purchase.
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/availableNow.jpg | height = 400px ]]
 
