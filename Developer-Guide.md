@@ -3,11 +3,14 @@ Required dependencies before building KaleWithFriends:
 * Java 1.6 SDK or greater
 * Play! Framework version 2.3.7
 
-## Instructions
+## Building and Testing
 Install required dependencies on development computer.
+
 Clone, fork, or download KaleWithFriends repository.
+
 Open a terminal and navigate to the KaleWithFriends project directory.
-To Test the dependencies and KaleWithFriends, type
+
+To test the dependencies and KaleWithFriends, type
 ```
 activator test
 ```
@@ -27,3 +30,12 @@ heroku create
 This will create a branch that Heroku will reference during deployment.
 
 Type ``` git push heroku master``` and the project will be uploaded to Heroku's application services. The upload will take some time depending on the size of the project and your Internet speed. Upon successful upload, you should see ```remote: Verifying deploy... done.``` To go to the deployed website, type ```heroku open```.
+
+#Overview of Project
+KaleWithFriends follows the MVC design paradigm using the Play! framework.
+
+##Model
+The primary models in KaleWithFriends are ```User``` ```Ingredient``` and ```Recipe```. ```User``` contains information on each individual user, such as name, location, and their stock of ingredients. ```Ingredient``` is the model that defines each individual ingredient a user can have. ```Ingredient``` also contains information on the freshness of the produce by the use of ```start``` and ```end``` dates. The ```Recipe``` model is used for defining recipes that users can cook using the available ingredients the Farmers can sell. The models can be found in the ```app/models``` folder.
+
+##View
+The primary views 
