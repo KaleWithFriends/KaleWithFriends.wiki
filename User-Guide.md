@@ -1,1 +1,34 @@
-User Guide
+#Home Page
+The home page of KaleWithFriends provides a simple login prompt for the user. 
+
+[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/homePage.jpg | height = 400px ]]
+
+#Dashboard
+Once logged in, you will be presented the Dashboard page. Here you will be able to view updates on other fellow users and various farmers. You are also able to search for various ingredients or recipes.
+
+[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/dashboard.jpg | height = 400px ]]
+
+#Farmer's Profile
+Contains information of a farmer's name, location, and their current stock of produce.
+
+[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/farmersProfile.jpg | height = 400px ]]
+
+#Cookbook
+Contains a list of all available recipes supported by KaleWithFriends. The search bar allows you search for specific recipes.
+
+[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/cookbook.jpg | height = 400px ]]
+
+#Local
+The local page provides a map and location of farmer's market nearby.
+
+[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/local.jpg | height = 400px ]]
+
+#Meal Planner
+The meal planner page provides all recipes that you are able to make given the list of fresh produce the farmers are currently selling.
+
+[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/mealPlanner.jpg | height = 400px ]]
+
+#Available Now
+The Available Now page contains all the fresh produce you can currently buy. The table lists the farmer, produce, price, and how much stock is left.
+[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/availableNow.jpg | height = 400px ]]
+
