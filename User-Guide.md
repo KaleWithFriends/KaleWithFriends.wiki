@@ -21,7 +21,7 @@ Contains a list of all available recipes supported by KaleWithFriends. The searc
 #Local
 The local page provides a map and location of farmer's market nearby.
 
-[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/local.jpg | height = 400px ]]
+[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/cookbook.jpg | height = 400px ]]
 
 #Meal Planner
 The meal planner page provides all recipes that you are able to make given the list of fresh produce the farmers are currently selling.
