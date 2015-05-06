@@ -26,7 +26,7 @@ Cookbook contains a list of all available recipes supported by KaleWithFriends. 
 #Recipe
 The recipe page contains information on a specific recipe. A picture, directions, and ingredients required are shown. Below the instructions, there are user reviews for the recipe.
 
-[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/recipe.png | height = 400px ]]
+[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/recipe.jpg | height = 400px ]]
 
 #Local
 The local page provides a map and location of farmer's market nearby.
