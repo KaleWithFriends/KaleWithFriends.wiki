@@ -13,6 +13,7 @@ Open a terminal and login to the PostgreSQL database manager with ```psql```.
 
 Once logged in, type ```create database kale_with_friends;```
 This will create the database necessary for KaleWithFriends.
+Type ```\q``` to exit the database manager.
 
 Next, navigate to the KaleWithFriends project directory.
 
