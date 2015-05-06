@@ -1,7 +1,12 @@
 #Home Page
-The home page of KaleWithFriends provides a simple login prompt for the user. 
+The home page of KaleWithFriends provides a short description of the application.
 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/homePage.jpg | height = 400px ]]
+
+#Login
+Clicking the login button on the navbar will bring you to a simple login screen.
+
+[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/login.jpg | height = 400px ]]
 
 #Dashboard
 Once logged in, you will be presented the Dashboard page. Here you will be able to view updates on other fellow users and various farmers. You are also able to search for various ingredients or recipes.
@@ -14,7 +19,7 @@ The farmer's profile page contains information for a farmer's name, location, an
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/farmersProfile.jpg | height = 400px ]]
 
 #Cookbook
-Cookbook contains a list of all available recipes supported by KaleWithFriends. The search bar allows you search for specific recipes. Clicking on a recipe will bring you the recipe page.
+Cookbook contains a list of all available recipes supported by KaleWithFriends. Clicking on a recipe will bring you the recipe page.
 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/cookbook.jpg | height = 400px ]]
 
@@ -26,7 +31,7 @@ The recipe page contains information on a specific recipe. A picture, directions
 #Local
 The local page provides a map and location of farmer's market nearby.
 
-[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/cookbook.jpg | height = 400px ]]
+[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/local.jpg | height = 400px ]]
 
 #Meal Planner
 The meal planner page provides all recipes that you are able to make given the list of fresh produce the farmers are currently selling.
