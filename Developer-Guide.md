@@ -2,13 +2,19 @@
 Required dependencies before building KaleWithFriends:
 * Java 1.6 SDK or greater
 * Play! Framework version 2.3.7
+* PostgreSQL 9.3.6
 
 ## Building and Testing
 Install required dependencies on development computer.
 
 Clone, fork, or download KaleWithFriends repository.
 
-Open a terminal and navigate to the KaleWithFriends project directory.
+Open a terminal and login to the PostgreSQL database manager with ```psql```.
+
+Once logged in, type ```create database kale_with_friends;```
+This will create the database necessary for KaleWithFriends.
+
+Next, navigate to the KaleWithFriends project directory.
 
 To test the dependencies and KaleWithFriends, type
 ```
@@ -35,16 +41,16 @@ Type ``` git push heroku master``` and the project will be uploaded to Heroku's 
 KaleWithFriends follows the MVC design paradigm using the Play! framework.
 
 ##Model
-The primary models in KaleWithFriends are ```User``` ```Ingredient``` and ```Recipe```. ```User``` contains information on each individual user, such as name, location, and their stock of ingredients. ```Ingredient``` is the model that defines each individual ingredient a user can have. ```Ingredient``` also contains information on the freshness of the produce by the use of ```start``` and ```end``` dates. The ```Recipe``` model is used for defining recipes that users can cook using the available ingredients the Farmers can sell. The models can be found in the ```app/models``` folder.
+The primary models in KaleWithFriends are ```Farmer``` ```TimedIngredient``` and ```Recipe```. ```Farmer``` contains information on each individual farmer, such as name, location, and their stock of ingredients. ```TimedIngredient``` is the model that defines each individual ingredient a farmer can have. ```TimedIngredient``` also contains information on the freshness of the produce by the use of ```start``` and ```end``` dates. The ```Recipe``` model is used for defining recipes that users can cook using the available ingredients the Farmers can sell. The models can be found in the ```app/models``` folder.
 
 ##View
 Each page in KaleWithFriends is represented by a view found in the ```app/views``` folder. 
 
-The ```FarmersDashboard``` and ```Dashboard``` are profile pages that allows a user to view and edit their preferences, such as their produce. These views uses the ```User``` model to fetch their data.
+The ```FarmersDashboard``` and ```FarmerProfile``` are profile pages that allows a user to view and edit their preferences, such as their produce. These views uses the ```User``` model to fetch their data.
 
 The ```AvailableNow``` page lists all current fresh produce that can be bought from a farmer. ```AvailiableNow``` uses a combination of the ```Ingredient``` and ```User``` models to generate the data.
 
-The ```Cookbook``` and ```MealPlanner``` pages lists all the recipes stored in KaleWithFriends. ```Recipe``` and ```Ingredient``` models are referenced to generate these views.
+The ```Cookbook``` and ```MealPlanner``` pages lists all the recipes stored in KaleWithFriends. ```Recipe``` and ```TimedIngredient``` models are referenced to generate these views.
 
 ##Controller
 The controller contains the ```Application``` class that controls all information passing for KaleWithFriends. Each view has a method that instructs the application on what to do as information is passed between different views. ```Application``` can be found in the ```app/controllers``` folder.
