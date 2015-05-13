@@ -59,4 +59,4 @@ The controller contains the ```Application``` class that controls all informatio
 In addition to the ```Application``` class, there is a ```routes``` file located in the ```conf``` folder. The ```routes``` file describes what method to use in ```Application``` as a new page is being rendered. 
 
 ##Assets
-The assets folder contains utility classes that help support the application. In particular, ```Timestamp``` is a static class that allows the developer to easily create calendar objects for a specific date. ```IngredientsToRecipe``` is also an abstract class that allows the application to fetch all the recipes that can be made currently with the given ingredients.
+The ```app/assets``` folder contains utility classes that help support the application. In particular, ```Timestamp``` is a static class that allows the developer to easily create calendar objects for a specific date. ```IngredientsToRecipe``` is also an abstract class that allows the application to fetch all the recipes that can be made currently with the given ingredients.
