@@ -8,12 +8,12 @@ Clicking the login button on the navbar will bring you to a simple login screen.
 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/login.jpg | height = 400px ]]
 
-#Farmer's Profile
+#Farmer's Private Profile
 Once logged in, the Farmer profile page is displayed. Here farmers can edit their contact information, post updates on the feed, and make adjustments to their inventory.
 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/farmerHome.jpg | height = 400px ]]
 
-#Farmer's Profile
+#Farmer's Public Profile
 This is the public view of a farmer's profile. Information about the farmer is displayed on the left, and the right has a list of currently available produce.
 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/farmerProfile.jpg | height = 400px ]]
