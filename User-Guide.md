@@ -13,6 +13,11 @@ Once logged in, you will be presented the Dashboard page. Here you will be able 
 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/dashboard.jpg | height = 400px ]]
 
+
+#Available Now
+The Available Now page contains all the fresh produce you can currently buy at a market. The tiles of produce lists what you can currently buy at a market. Switching to a different market can be done by using the dropdown menu "Select Market". In addition, clicking on a produce will bring you to farmer's profile page that is selling it.
+
+[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/availableNow.jpg | height = 400px ]]
 #Farmer's Profile
 The farmer's profile page contains information for a farmer's name, location, and their current inventory of produce.
 
@@ -28,18 +33,10 @@ The recipe page contains information on a specific recipe. A picture, directions
 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/recipe.jpg | height = 400px ]]
 
-#Local
-The local page provides a map and location of farmer's market nearby.
-
-[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/local.jpg | height = 400px ]]
-
 #Meal Planner
 The meal planner page provides all recipes that you are able to make given the list of fresh produce the farmers are currently selling.
 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/mealPlanner.jpg | height = 400px ]]
 
-#Available Now
-The Available Now page contains all the fresh produce you can currently buy. The table lists the farmer, produce, price, and how much stock is available for purchase. Clicking on a farmer will bring you their profile page.
 
-[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/availableNow.jpg | height = 400px ]]
 
