@@ -34,7 +34,7 @@ Cookbook contains a list of all available recipes supported by KaleWithFriends. 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/cookbook.jpg | height = 400px ]]
 
 #Recipe
-The recipe page contains information on a specific recipe. A picture, directions, and ingredients required are shown. Below the instructions, there are user reviews for the recipe.
+The recipe page contains information on a specific recipe. A picture, directions, and ingredients required are shown.
 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/recipe.jpg | height = 400px ]]
 #Meal Planner
