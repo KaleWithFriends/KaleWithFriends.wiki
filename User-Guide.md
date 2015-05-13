@@ -13,6 +13,10 @@ Once logged in, you will be presented the Dashboard page. Here you will be able 
 
 [[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/dashboard.jpg | height = 400px ]]
 
+#Markets
+The Markets page contains all the markets you can go to. Clicking on a farmer will bring you to the farmer's profile page.
+
+[[ https://raw.githubusercontent.com/KaleWithFriends/KaleWithFriends/master/doc/images/markets.jpg | height = 400px ]]
 
 #Available Now
 The Available Now page contains all the fresh produce you can currently buy at a market. The tiles of produce lists what you can currently buy at a market. Switching to a different market can be done by using the dropdown menu "Select Market". In addition, clicking on a produce will bring you to farmer's profile page that is selling it.
